@@ -1,0 +1,194 @@
+#images-conteneur{
+
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    column-gap:20px;
+    row-gap:40px;
+   background: linear-gradient(120deg, #020617, #0f172a, #1e293b);
+   color:black;
+   
+    
+}
+
+
+.Album-images{
+    height:450px;
+    object-fit: cover;
+     width: 100%;
+  object-fit: cover;  
+  object-position: center; 
+border-top-left-radius:10px;
+border-top-right-radius:10px;
+
+
+}
+
+.image{
+
+    border-style:none;
+    height:600px;
+    max-width:260;
+    background-color:whitesmoke;
+  box-shadow: 6px 6px 4px 5px  rgba(0, 0, 0, 0.45);
+  border-radius:  10px;;
+}
+
+
+.image-Nom{
+    font-family:Arial;
+    font-weight:bold;
+    font-size:20px;
+    font-family:Tahoma;
+    margin-left:20px;
+    margin-top:10px;
+    
+}
+
+.image-date{
+    font-family:Arial;
+    font-size:12px;
+    margin-left:30px;
+    margin-top:12px;
+    color:rgb(88, 88, 88);
+}
+
+
+.image-information{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center;
+    padding-right:20px;
+    
+    
+}
+
+
+
+
+.image:hover {
+  transform: scale(1.08);
+  filter: brightness(0.9);
+  transform-origin: center;
+  z-index:1;
+}
+
+
+.button-choisir-conteneur{
+  margin-top:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  
+}
+
+.button-choisir{
+     color:white;
+     font-size:18px;
+     background-color:black;
+  transition: background-color 0.15s, color 0.15s;
+
+    border-radius:7px;
+    font-weight:bold;
+
+    
+}
+
+.button-choisir:hover{
+  background-color:rgb(250, 181, 91);
+  color:black;
+}
+
+.albums-types{
+  display:flex;
+  margin:40px;
+  margin-bottom:60px;
+  align-items: center;
+  justify-content:space-between;
+}
+
+.albums-types div{
+        display:flex;
+        align-items:center;
+        justify-content:Center;
+        background-color:black;
+        padding:20px;
+        color:white;
+        font-size:16px;
+        font-weight:bold;
+        border-radius:10px;
+        font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+       transition: background-color 0.25s;
+         cursor: pointer;
+
+}
+
+
+.albums-types div:hover{
+        display:flex;
+        align-items:center;
+        justify-content:Center;
+        background-color:rgb(196, 192, 192);
+        padding:20px;
+        color:black;
+        font-size:16px;
+        font-weight:bold;
+        border-radius:10px;
+        font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+       transition: background-color 0.15s;
+
+
+}
+
+
+
+
+.titre{
+  font-size:30px;
+  margin-top:20px;
+  margin-bottom:18px;
+  font-family:Verdana;
+  font-weight:bold;
+
+}
+
+
+.information{
+  text-align: center;
+    font-family:Verdana;
+    display: flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content:center;
+    margin:30px;
+    margin-bottom:50px;
+}
+
+.paragraphe{
+
+  line-height:23px;
+  width: 600px;
+  
+}
+
+
+.album-voir{
+     color:white;
+     font-size:18px;
+     background-color:black;
+  transition: background-color 0.15s, color 0.15s;
+      width:200px;
+    border-radius:7px;
+    font-weight:bold;
+    padding-left:20px;
+    padding-right:20px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    padding-right:10px;
+
+}
+
+.album-voir:hover{
+ background-color: #497bcc;
+  color:black;
+}

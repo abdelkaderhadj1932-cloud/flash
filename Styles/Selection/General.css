@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+body{
+
+height:100vh;
+padding-top:40px;
+text-align: center;
+ background-color:rgb(250, 181, 91);
+
+
+}
+
+
+input{
+  width:120px;
+  height:32px;
+  border-radius:10px;
+  border-style:none;
+  margin:20px;
+ 
+}
+
+button{
+  width:80px;
+  height:44px;
+  margin-left:30px;
+  cursor: pointer;
+   border-style:none;
+}
+

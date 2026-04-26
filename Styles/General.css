@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+body{
+
+height:100vh;
+padding:30px;
+padding-top:140px;
+background: linear-gradient(120deg, #020617, #0f172a, #1e293b);
+color: #ffffff;
+
+
+}
+
+
+button{
+  
+  width:120px;
+  height:44px;
+  margin-left:30px;
+  cursor: pointer;
+   border-style:none;
+}
+
+.ajouter-image{
+  background-color: black;
+  color:white;
+  margin-left:400px;
+  margin-right:400px;
+}

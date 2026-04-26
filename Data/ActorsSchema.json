@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Actors Schema",
+  "type": "object",
+  "required": ["Actors"],
+  "properties": {
+    "Actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "dateofBirth",
+          "age",
+          "nationality",
+          "category",
+          "src"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dateofBirth": {
+            "type": "integer",
+            "minimum": 1800,
+            "maximum": 2026
+          },
+          "age": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 150
+          },
+          "nationality": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "src": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

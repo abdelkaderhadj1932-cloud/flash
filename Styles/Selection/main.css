@@ -1,0 +1,142 @@
+.image-utilisateur{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    column-gap:20px;
+    row-gap: 100px;
+    margin:10px;
+    margin-left:30px;
+}
+
+
+.photo{
+
+     width:280px;
+     height:400px;
+     display:flex;
+     flex-direction: column;
+     align-items: center;
+    box-shadow: 6px 6px 4px 5px  rgba(0, 0, 0, 0.45);
+    background-color: rgb(129, 128, 127);
+
+}
+
+.photo-selectioner{
+    object-fit: cover;
+    object-position:center;
+   
+    width: 280px;
+    height: 300px;
+}
+
+.Suprimer{
+
+width:130px;
+margin-top: 30px;
+  height:44px;
+  cursor: pointer;
+   border-style:none;
+   border-radius:8px;
+   font-size:20px;
+   font-weight: bold;
+   transition: background-color 0.25s;
+
+}
+
+
+
+.Suprimer:hover{
+
+width:130px;
+margin-top: 30px;
+  height:44px;
+  cursor: pointer;
+   border-style:none;
+   border-radius:8px;
+   font-size:20px;
+   font-weight: bold;
+   background-color: black;
+   color:white;
+
+}
+
+
+.photo:hover{
+
+ transform: scale(1.08);
+  filter: brightness(0.9);
+  transform-origin: center;
+}
+
+.camera-icon{
+    height:30px;
+}
+
+.upload-icon{
+     height:30px;
+     
+}
+
+
+.ajouter-image{
+
+    display:flex;
+    align-items:center;
+    
+    justify-content: center;
+    margin-top:80px;
+    margin-bottom:80px;
+}
+
+.upload-button{
+    margin:10px;
+}
+
+#result{
+    font-size:15px;
+    margin:20px;
+}
+
+.text-information{
+
+font-size:25px;
+font-weight: bold;
+}
+
+.ajouter-image{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.file{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:20px;
+    
+}
+
+#imageFile{
+  width:200px;
+  height:60px;
+  margin-left:30px;
+  cursor: pointer;
+   border-style:none;
+
+}
+
+
+#saveAllImages{
+    margin:100px;
+    height:62px;
+    width:360px;
+    font-size: 18px;
+    font-family:arial;
+    font-weight:bold;
+
+}
+
+h1{
+    margin :100px;
+}

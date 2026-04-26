@@ -1,0 +1,94 @@
+{
+  "Actors": [
+    {
+      "id": 1,
+      "name": "Brad Pitt",
+      "dateofBirth": 1963,
+      "age": 63,
+      "nationality": "American",
+      "category": "action/drama",
+      "src": "images/Actors/Brad_Pitt.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Tom Hardy",
+      "dateofBirth": 1977,
+      "age": 49,
+      "nationality": "British",
+      "category": "action/drama",
+      "src": "images/Actors/Tom_Hardy.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Mel Gibson",
+      "dateofBirth": 1956,
+      "age": 70,
+      "nationality": "Australian-American",
+      "category": "action/drama",
+      "src": "images/Actors/Mel_Gibson.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Tom Cruise",
+      "dateofBirth": 1962,
+      "age": 64,
+      "nationality": "American",
+      "category": "action",
+      "src": "images/Actors/Tom_Cruise.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Al Pacino",
+      "dateofBirth": 1940,
+      "age": 86,
+      "nationality": "American",
+      "category": "crime/drama",
+      "src": "images/Actors/Al_Pacino.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Arnold Schwarzenegger",
+      "dateofBirth": 1947,
+      "age": 79,
+      "nationality": "Austrian-American",
+      "category": "action",
+      "src": "images/Actors/Arnold_Schwarzenegger.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Scott Adkins",
+      "dateofBirth": 1976,
+      "age": 49,
+      "nationality": "British",
+      "category": "fight/action",
+      "src": "images/Actors/Scott_Adkins.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Ryan Gosling",
+      "dateofBirth": 1980,
+      "age": 46,
+      "nationality": "Canadian",
+      "category": "drama/action",
+      "src": "images/Actors/Ryan_Gosling.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Jason Statham",
+      "dateofBirth": 1967,
+      "age": 59,
+      "nationality": "British",
+      "category": "action",
+      "src": "images/Actors/Jason_Statham.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Sylvester Stallone",
+      "dateofBirth": 1946,
+      "age": 80,
+      "nationality": "American",
+      "category": "action",
+      "src": "images/Actors/Sylvester_Stallone.jpg"
+    }
+  ]
+}

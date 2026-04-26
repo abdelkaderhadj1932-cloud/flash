@@ -1,0 +1,110 @@
+
+Header{
+     
+    background-color:black;
+    height:100px;
+    top:0px;
+    right:0px;
+    left:0px;
+    position:fixed;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    z-index:2;
+   
+  
+}
+
+.Gobutton{
+    background-color: black;
+}
+
+
+
+
+
+.inon{
+    height:70px;
+    width:70px;
+    border-radius:35px;
+    object-fit:contain;
+}
+
+
+#bare-de-Recherche{
+    height:52px;
+    flex:auto;
+    border-bottom-left-radius:20px;
+    border-top-left-radius:20px;
+    padding-left:30px;
+
+
+}
+
+.button-Recherche{
+
+    height:50px;
+    border-bottom-right-radius:7px;
+    border-top-right-radius:7px;
+    width:60px;
+    margin-left:-1px;
+    cursor: pointer;
+    border-style:none;
+    background-color: #0f3470;
+}
+
+.Recherche-icon{
+    height:30px;
+    color:aliceblue;
+}
+
+.choose-icon{
+    height:45px;
+    color:white;
+    
+}
+
+
+.Number-images-Selectioner{
+    position:absolute;
+    left:30px;
+    top:18px;
+    font-size:26px;
+    font-weight:bold;
+    color:rgb(250, 181, 91);
+
+}
+
+.icon-conteneur{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:30px;
+}
+
+.Selection-link-contineur{
+    
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    margin-right:30px;
+}
+
+
+.bare-de-Recherche-conteneur{
+    display:flex;
+    flex:auto;
+    align-items:center;
+    justify-content:center;
+    margin-left:30px;
+    margin-right:30px;
+  
+}
+
+#bare-de-Recherche::placeholder{
+    font-size:18px;
+}

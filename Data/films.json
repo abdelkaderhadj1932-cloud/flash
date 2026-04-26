@@ -1,0 +1,175 @@
+{
+    "films": [
+        {
+            "id": 1,
+            "title": "Avengement",
+            "year": 2019,
+            "starring": "Scott Adkins",
+            "rating": 6.5,
+            "category": "Action",
+            "src": "images\/Films\/Avengement.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Wrath of Man",
+            "year": 2021,
+            "starring": "Jason Statham",
+            "rating": 7.1,
+            "category": "Action",
+            "src": "images\/Films\/Wrath_of_Man.jpg"
+        },
+        {
+            "id": 3,
+            "title": "The Beekeeper",
+            "year": 2024,
+            "starring": "Jason Statham",
+            "rating": 6.7,
+            "category": "Action",
+            "src": "images\/Films\/Beekeeper.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Undisputed III: Redemption",
+            "year": 2010,
+            "starring": "Scott Adkins",
+            "rating": 7.4,
+            "category": "Action",
+            "src": "images\/Films\/Undisputed_ Redemption.jpg"
+        },
+        {
+            "id": 5,
+            "title": "The Patriot",
+            "year": 2000,
+            "starring": "Mel Gibson",
+            "rating": 7.2,
+            "category": "War",
+            "src": "images\/Films\/Patriot.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Braveheart",
+            "year": 1995,
+            "starring": "Mel Gibson",
+            "rating": 8.3,
+            "category": "War",
+            "src": "images\/Films\/Braveheart.jpg"
+        },
+        {
+            "id": 7,
+            "title": "Predator",
+            "year": 1987,
+            "starring": "Arnold Schwarzenegger",
+            "rating": 7.8,
+            "category": "Action",
+            "src": "images\/Films\/Predator.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Terminator 2: Judgment Day",
+            "year": 1991,
+            "starring": "Arnold Schwarzenegger",
+            "rating": 8.6,
+            "category": "Action",
+            "src": "images\/Films\/Terminator2.jpg"
+        },
+        {
+            "id": 9,
+            "title": "Scarface",
+            "year": 1983,
+            "starring": "Al Pacino",
+            "rating": 8.3,
+            "category": "Drama",
+            "src": "images\/Films\/Scarface.jpg"
+        },
+        {
+            "id": 10,
+            "title": "The Godfather",
+            "year": 1972,
+            "starring": "Al Pacino",
+            "rating": 9.2,
+            "category": "Drama",
+            "src": "images\/Films\/Godfather.jpg"
+        },
+        {
+            "id": 11,
+            "title": "The Place Beyond the Pines",
+            "year": 2012,
+            "starring": "Ryan Gosling",
+            "rating": 7.3,
+            "category": "Drama",
+            "src": "images\/Films\/Place_Beyond_the_Pines.jpg"
+        },
+        {
+            "id": 12,
+            "title": "The Nice Guys",
+            "year": 2016,
+            "starring": "Ryan Gosling",
+            "rating": 7.4,
+            "category": "Comedy",
+            "src": "images\/Films\/Nice_Guys.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Top Gun",
+            "year": 1986,
+            "starring": "Tom Cruise",
+            "rating": 6.9,
+            "category": "Action",
+            "src": "images\/Films\/Top_Gun.jpg"
+        },
+        {
+            "id": 14,
+            "title": "American Made",
+            "year": 2017,
+            "starring": "Tom Cruise",
+            "rating": 7.1,
+            "category": "Action",
+            "src": "images\/Films\/American_Made.jpg"
+        },
+        {
+            "id": 15,
+            "title": "World War Z",
+            "year": 2013,
+            "starring": "Brad Pitt",
+            "rating": 7,
+            "category": "Action",
+            "src": "images\/Films\/World_War_Z.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Rambo: Last Blood",
+            "year": 2019,
+            "starring": "Sylvester Stallone",
+            "rating": 6.1,
+            "category": "Action",
+            "src": "images\/Films\/Rambo_Last_Blood.jpg"
+        },
+        {
+            "id": 17,
+            "title": "Fury",
+            "year": 2014,
+            "starring": "Brad Pitt",
+            "rating": 7.6,
+            "category": "War",
+            "src": "images\/Films\/Fury.jpg"
+        },
+        {
+            "id": 18,
+            "title": "Legend",
+            "year": 2015,
+            "starring": "Tom Hardy",
+            "rating": 6.9,
+            "category": "Arama",
+            "src": "images\/Films\/Legend.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Rambo (2008)",
+            "year": 2008,
+            "starring": "Sylvester Stallone",
+            "rating": 7,
+            "category": "Action",
+            "src": "images\/Films\/Rambo(2008).jpg"
+        }
+    ]
+}
